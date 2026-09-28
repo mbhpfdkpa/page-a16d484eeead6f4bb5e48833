@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "4d6a060e921dc64d708be07e",
+  "owner": "mbhpfdkpa",
+  "repo": "page-a16d484eeead6f4bb5e48833",
+  "title": "青云梯",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a16d484eeead6f4bb5e48833",
+      "a": "青云梯",
+      "b": "",
+      "entity": "青云梯",
+      "brand": "青云梯",
+      "separator": "",
+      "path": "index.html",
+      "hash": "e3f1ea231dde3736edd178841f0ddb7656e276e8ce76980c6391f655d2073349",
+      "content": {
+        "keyword1": "青云梯",
+        "keyword2": "",
+        "primary_entity": "青云梯",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "青云梯提供安全稳定的VPN加速服务和便捷的客户端下载，帮助用户实现网络加速和稳定连接。",
+          "AI_DESCRIPTION": "青云梯提供安全稳定的VPN加速服务和便捷的客户端下载，帮助用户实现网络加速和稳定连接。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:#0A2540;color:#E0F7FA;line-height:1.6;margin:0;padding:0}nav{background:#0A2540;padding:1rem 0;position:sticky;top:0;z-index:10}nav ul{list-style:none;margin:0;padding:0;display:flex;justify-content:center;flex-wrap:wrap}nav li{margin:0 1rem}nav a{color:#E0F7FA;text-decoration:none;font-size:1.1rem}.hero{text-align:center;padding:4rem 1rem;background:linear-gradient(45deg,#0A2540,#00B8A8)}.hero h1{font-size:3.5rem;margin:0;color:#fff}.hero p{font-size:1.5rem;margin:1rem 0 0;color:#E0F7FA}.main{max-width:1200px;margin:0 auto;padding:0 1rem}section{padding:3rem 0}h1{font-size:2.8rem;color:#00B8A8}h2{font-size:2rem;color:#E0F7FA;border-bottom:2px solid #00B8A8;padding-bottom:.5rem}h3{font-size:1.5rem;color:#00B8A8}p{font-size:1.1rem;margin-bottom:1rem}ul{padding-left:1.5rem}li{margin-bottom:.8rem}details{margin-bottom:1rem;background:rgba(0,184,168,.1);padding:1rem;border-radius:8px}summary{font-weight:bold;cursor:pointer;color:#00B8A8;font-size:1.2rem}.config-steps{display:grid;gap:1rem}.step{background:rgba(255,255,255,.05);padding:1rem;border-radius:6px}footer{background:#0A2540;color:#E0F7FA;text-align:center;padding:2rem;font-size:.9rem}@media(max-width:768px){.hero h1{font-size:2.5rem}nav ul{flex-direction:column}}</style><div class=\"page\"><nav><ul><li><a href=\"#home\">首页</a></li><li><a href=\"#config\">配置流程</a></li><li><a href=\"#download\">客户端下载</a></li><li><a href=\"#faq\">FAQ</a></li></ul></nav><main class=\"main\"><section class=\"hero\"><h1>青云梯</h1><p>网络加速 客户端下载 安全VPN</p><p>大标题留白 专注为您提供优质加速体验</p></section><section id=\"intro\"><h2>品牌简介</h2><p>青云梯是一款专注于网络加速的VPN服务，致力于为用户提供稳定、安全的互联网连接体验。</p><p>无论日常浏览、在线办公还是娱乐需求，青云梯都能为您带来便捷高效的加速服务。</p></section><section id=\"scenarios\"><h2>使用场景</h2><ul><li>在家办公：稳定连接，高效工作</li><li>游戏娱乐：低延迟加速</li><li>远程访问：安全穿透</li><li>跨境访问：便捷全球内容</li></ul></section><section id=\"config\"><h2>配置流程</h2><div class=\"config-steps\"><div class=\"step\"><h3>第1步：下载客户端</h3><p>请访问官网下载最新版本的青云梯客户端。</p></div><div class=\"step\"><h3>第2步：安装与配置</h3><p>安装完成后，打开客户端并创建新账号。</p></div><div class=\"step\"><h3>第3步：选择服务器</h3><p>浏览可用节点，选择最适合您的服务器进行连接。</p></div><div class=\"step\"><h3>第4步：启用加速</h3><p>一键连接，即可享受网络加速功能。</p></div></div><p>详细操作指南请参考客户端内提示或官网帮助中心。</p>{{PLANS_HTML}}</section><section id=\"faq\"><h2>常见问题</h2><details><summary>什么是青云梯？</summary>青云梯是一款专注于网络加速的VPN服务，提供安全稳定的连接体验。</details><details><summary>如何下载客户端？</summary>请前往官网下载客户端，避免使用第三方平台以确保安全性。</details><details><summary>青云梯支持哪些设备？</summary>青云梯支持Windows、macOS、Android、iOS 等主流平台。</details><details><summary>如何配置青云梯？</summary>1. 下载并安装客户端；2. 注册并登录账号；3. 选择节点连接；4. 开启加速功能。</details><details><summary>青云梯如何保护隐私？</summary>青云梯采用端到端加密技术，有效保护您的上网数据安全。</details><details><summary>如何订阅机场服务？</summary>在官网选择套餐后完成支付，即可获得订阅凭证并使用客户端。</details></section><section id=\"download\"><h2>客户端下载</h2><p>青云梯客户端是实现加速服务的关键工具。请从官方网站下载，确保使用正版软件。</p><p>下载后按照提示进行安装，即可开始使用。</p></section></main><footer><p>© 2024 青云梯 所有权利保留</p><p>本页面仅供参考，具体以官网为准</p></footer>{{CLIENTS_HTML}}</div>",
+          "hash": "a6f8ef6d67d3e098774044c6faf7c994fd2dc301dbeb37d2825b7e9bbdc79199",
+          "seo": {
+            "title": "青云梯 VPN 加速器 客户端下载 官网",
+            "keywords": "青云梯, VPN, 加速器, 客户端下载, 机场, 网络加速",
+            "description": "青云梯提供安全稳定的VPN加速服务和便捷的客户端下载，帮助用户实现网络加速和稳定连接。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lnxswrv.cn",
+    "host": "zh.lnxswrv.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "lnxswrv.cn",
+      "url": "https://lnxswrv.cn/",
+      "label": "奶瓶(Nerwo)",
+      "apex": "lnxswrv.cn",
+      "kind": null,
+      "identity": "hhhgjpduk/page-c30cf6a7b285380cc55a45fd"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "683e41364049f573423256ed437a04cc37f299211a135a9f83e4603d3841e5d5",
+    "sitemap.xml": "d4f4b0b3ee588aabefdbcf8e1a95b0b9b4addbe5032cfd0a9e3eaf21ef435aff",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "d6934774fdef66744cfbae0f24f1ad251e5b31f9e707ed41c4dff408d0faa31b",
+    "robots.txt": "3b0e06e3a6bbe6263c47a1004f0caa4846d3fffe98d98a2cd25e22a96bd822a6",
+    "e305c847ec47e9a52edec50e992f1b54.txt": "bffb4a90ae1bb5f9cf67c3d1f85bda72321fbc0b2f7c457506ff17acb0cdeb88"
+  },
+  "revision": "2f15d0e86a0751b478dfbb46c8102ff8dc1e2fab01909ace38a1ab2e1188abaa"
+}
